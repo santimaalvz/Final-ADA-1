@@ -109,5 +109,5 @@ RESULTADO DEL ÁREA DEL CÍRCULO: 78.54
 
 ## Autor
 
-**Santiago Morales Álvarez**
+**Santiago Morales Alvarez**
 Análisis y Diseño de Algoritmos I — Examen Final
