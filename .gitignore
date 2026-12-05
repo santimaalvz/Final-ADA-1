@@ -1,0 +1,14 @@
+# Build
+bin/
+obj/
+*.user
+*.suo
+
+# IDE
+.idea/
+.vs/
+.vscode/
+
+# Sistema
+Thumbs.db
+desktop.ini
